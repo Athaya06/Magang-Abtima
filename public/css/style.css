@@ -1,0 +1,36 @@
+/* Efek hover halus untuk semua link & tombol */
+a, button {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Navbar bayangan halus */
+header {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover pada tombol utama */
+.btn-primary {
+  background-color: #800000;   /* maroon */
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #660000; /* maroon lebih gelap */
+  transform: translateY(-2px);
+}
+
+/* Animasi muncul perlahan */
+.animate-fade-in {
+  opacity: 0;
+  animation: fade-in 1.5s ease forwards;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

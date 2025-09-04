@@ -1,0 +1,488 @@
+Header
+<div class="container mx-auto flex items-center justify-between py-4 px-6">
+   <a href="/" class="text-2xl font-bold text-blue-600">Abtima</a>
+   	<button id="themeToggle" class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700">
+        🌙
+	</button>
+</div>
+
+
+
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PT Abqpry Multi Prima | Solusi Digital Profesional</title>
+  <meta name="description" content="Website profil perusahaan modern, responsif, dan cepat menggunakan Tailwind CSS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind config
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
+          colors: {
+            brand: {
+              50: "#eef7ff",
+              100: "#d8ecff",
+              200: "#b6dbff",
+              300: "#86c4ff",
+              400: "#56a9ff",
+              500: "#2a88ff",
+              600: "#800000",
+              700: "#800000",
+              800: "#0f439a",
+              900: "#103b7d",
+            },
+          },
+          boxShadow: {
+            glow: "0 10px 30px -10px rgba(16, 59, 125, 0.35)",
+          },
+        },
+      },
+      darkMode: 'class'
+    }
+  </script>
+  <style>
+    :root { color-scheme: light dark; }
+    .container-px { @apply px-4 sm:px-6 lg:px-8; }
+    .glass { backdrop-filter: blur(8px); background: color-mix(in oklab, white 70%, transparent); }
+    .dark .glass { background: color-mix(in oklab, #0b1220 60%, transparent); }
+  </style>
+</head>
+<body class="bg-white text-slate-800 dark:bg-slate-950 dark:text-slate-100">
+  <!-- Top bar -->
+  <div class="hidden md:block text-sm py-2 bg-slate-50 dark:bg-slate-900/60 border-b border-slate-200/60 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto container-px flex items-center justify-between">
+      <p>📍 Karawang, Indonesia</p>
+      <div class="flex items-center gap-4">
+        <a href="mailto:halo@perusahaan.co" class="hover:underline">halo@perusahaan.co</a>
+        <a href="tel:+6281234567890" class="hover:underline">(0267) 4421200</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/70 dark:bg-slate-950/50 glass border-b border-slate-200/50 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto container-px">
+      <div class="flex items-center justify-between py-3">
+        <a href="#home" class="flex items-center gap-2 group">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white shadow-glow group-hover:scale-105 transition">A</span>
+          <span class="font-extrabold text-xl tracking-tight">PT Abqory <span class="text-brand-600">Multi Prima</span></span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 font-medium">
+          <a href="#layanan" class="hover:text-brand-600">Layanan</a>
+          <a href="#tentang" class="hover:text-brand-600">Tentang</a>
+          <a href="#portofolio" class="hover:text-brand-600">Portofolio</a>
+          <a href="#harga" class="hover:text-brand-600">Harga</a>
+          <a href="#kontak" class="hover:text-brand-600">Kontak</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" class="p-2 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-900" aria-label="Toggle theme">
+            <svg id="iconSun" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+            <svg id="iconMoon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+          </button>
+          <a href="#kontak" class="hidden sm:inline-flex bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-xl shadow-glow">Konsultasi Gratis</a>
+          <button id="menuBtn" class="md:hidden p-2 rounded-xl border border-slate-200 dark:border-slate-800" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="md:hidden hidden pb-4">
+        <nav class="grid gap-2">
+          <a href="#layanan" class="py-2">Layanan</a>
+          <a href="#tentang" class="py-2">Tentang</a>
+          <a href="#portofolio" class="py-2">Portofolio</a>
+          <a href="#harga" class="py-2">Harga</a>
+          <a href="#kontak" class="py-2">Kontak</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-brand-50 to-white dark:from-slate-900 dark:to-slate-950"></div>
+    <div class="max-w-7xl mx-auto container-px py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-700/80 dark:text-brand-300">#1 MEMBANGUN MASA DEPAN</span>
+        <h1 class="mt-3 text-4xl md:text-5xl font-extrabold leading-tight">Bangun <span class="text-brand-600">Bersama</span> & Wujudkan Masa Depan</h1>
+        <p class="mt-4 text-slate-600 dark:text-slate-300 max-w-xl">Kami menyediakan layanan konstruksi mulai dari konsep, perencanaan, desain, hingga realisasi bangunan untuk memastikan setiap proyek berdiri dengan kualitas terbaik dan memberikan nilai jangka panjang.</p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="#kontak" class="bg-brand-600 hover:bg-brand-700 text-white px-5 py-3 rounded-xl shadow-glow font-semibold">Diskusi Proyek</a>
+          <a href="#portofolio" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 font-semibold hover:bg-slate-50 dark:hover:bg-slate-900">Lihat Portofolio</a>
+        </div>
+        <div class="mt-8 flex items-center gap-6 text-sm text-slate-500 dark:text-slate-400">
+          <div class="flex items-center gap-2"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Garansi kepuasan</div>
+          <div class="flex items-center gap-2"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Dukungan 24/7</div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -top-10 -left-10 h-40 w-40 rounded-full bg-brand-200 blur-3xl opacity-60"></div>
+        <img src="https://lh3.googleusercontent.com/p/AF1QipN-L3WR3k6VAkUE8tdQ6JP60n2SDhSXxESfrUCu=s1360-w1360-h1020-rw" alt="Tim profesional" class="relative rounded-2xl shadow-2xl shadow-brand-900/10 ring-1 ring-slate-200 dark:ring-slate-800" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients -->
+  <section class="py-10 border-y border-slate-200/60 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto container-px">
+      <p class="text-center text-sm uppercase tracking-widest text-slate-500">Dipercaya oleh brand terkemuka</p>
+      <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 opacity-70">
+        <img src="https://static.diginusantara.com/2025/02/05/logo-yamaha-gyFXY.jpeg" class="mx-auto" alt="Client 1"/>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo_9tdnk1LZnuz_Of9jWxv8wNtn-XoCG-OoQ&s" class="mx-auto" alt="Client 2"/>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmddCcWqOXF3vkfhyum_BO8MP0PjEWHNm5xQ&s" class="mx-auto" alt="Client 3"/>
+        <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/mlogo/INO-60085-da3e8f15-1bae-4824-aa26-8c7a5c2b6641.jpeg" class="mx-auto" alt="Client 4"/>
+        <img src="https://www.paragon-innovation.com/static/media/paragon-corp.98d5977b.png" class="mx-auto" alt="Client 5"/>
+        <img src="https://files.klob.id/public/mco01/kgrvzul8/Logo_TMMIN_-_HRD_Recruitmentent_TMMIN.png" class="mx-auto" alt="Client 6"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="layanan" class="py-20">
+    <div class="max-w-7xl mx-auto container-px">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Layanan Unggulan</h2>
+        <p class="mt-3 text-slate-600 dark:text-slate-300">Solusi yang dirancang untuk hasil bisnis nyata.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 hover:shadow-xl transition bg-white/60 dark:bg-slate-900/40">
+          <div class="h-12 w-12 rounded-xl bg-brand-600/10 text-brand-700 dark:text-brand-300 inline-flex items-center justify-center">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h18v12H3z"/><path d="M7 20h10"/></svg>
+          </div>
+          <h3 class="mt-4 font-bold text-lg">Konstruksi Bangunan Gedung</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Membangun berbagai jenis gedung seperti rumah tinggal, perkantoran, hotel, sekolah, hingga rumah sakit dengan desain yang fungsional, aman, dan estetik sesuai kebutuhan klien.</p>
+          <ul class="mt-3 text-sm list-disc pl-5 space-y-1 text-slate-600 dark:text-slate-300">
+            <li>Rumah tinggal (minimalis, modern, mewah)</li>
+            <li>Gedung perkantoran</li>
+            <li>Hotel & apartemen</li>
+            <li>Rumah sakit & fasilitas publik</li>
+            <li>Sekolah & kampus</li>
+          </ul>
+        </div>
+        <!-- Card -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 hover:shadow-xl transition bg-white/60 dark:bg-slate-900/40">
+          <div class="h-12 w-12 rounded-xl bg-brand-600/10 text-brand-700 dark:text-brand-300 inline-flex items-center justify-center">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="mt-4 font-bold text-lg">Konstruksi Infrastruktur</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Menyediakan pembangunan infrastruktur vital seperti jalan, jembatan, bandara, pelabuhan, serta sistem drainase untuk mendukung mobilitas dan pertumbuhan ekonomi.</p>
+          <ul class="mt-3 text-sm list-disc pl-5 space-y-1 text-slate-600 dark:text-slate-300">
+            <li>Jalan Raya & Jembatan</li>
+            <li>Tol & flyover</li>
+            <li>Bandara & pelabuhan</li>
+            <li>Sistem drainase & irigasi</li>
+            <li>Terowongan</li>
+          </ul>
+        </div>
+        <!-- Card -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 hover:shadow-xl transition bg-white/60 dark:bg-slate-900/40">
+          <div class="h-12 w-12 rounded-xl bg-brand-600/10 text-brand-700 dark:text-brand-300 inline-flex items-center justify-center">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 13V7a2 2 0 0 0-2-2h-5"/><path d="M4 7v10a2 2 0 0 0 2 2h5"/><path d="M3 7h18"/><path d="M3 13h18"/></svg>
+          </div>
+          <h3 class="mt-4 font-bold text-lg">Layanan Pendukung / Produk Tambahan</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Menawarkan jasa konsultasi, desain arsitektur, perencanaan, renovasi, manajemen proyek, hingga interior dan landscape design untuk memastikan hasil pembangunan lebih optimal dan bernilai tambah.</p>
+          <ul class="mt-3 text-sm list-disc pl-5 space-y-1 text-slate-600 dark:text-slate-300">
+            <li>Desain arsitektur & perencanaan struktur</li>
+            <li>Renovasi & restorasi bangunan</li>             
+            <li>Manajemen proyek (Project Management)</li>    
+            <li>Konsultasi teknis & engineering</li>                        
+            <li>Interior & landscape design</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About + Stats -->
+  <section id="tentang" class="py-20 bg-slate-50 dark:bg-slate-900/30">
+    <div class="max-w-7xl mx-auto container-px grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-extrabold">Tentang Kami</h2>
+        <p class="mt-4 text-slate-600 dark:text-slate-300">Sejak 2018, kami telah membantu berbagai perusahaan, instansi, dan individu mewujudkan proyek konstruksi yang kokoh dan bernilai. Dengan tim ahli multidisiplin, kami memadukan perencanaan matang, desain inovatif, dan eksekusi berkualitas tinggi.</p>
+        <ul class="mt-6 space-y-3 text-slate-700 dark:text-slate-300">
+          <li class="flex gap-3"><span class="mt-1">✅</span><span>Fokus pada kualitas & ketepatan waktu</span></li>
+          <li class="flex gap-3"><span class="mt-1">✅</span><span>Perencanaan matang & eksekusi transparan</span></li>
+          <li class="flex gap-3"><span class="mt-1">✅</span><span>Layanan purna bangun & perawatan berkelanjutan</span></li>
+        </ul>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="rounded-2xl p-6 border border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/40 text-center">
+          <div class="text-4xl font-extrabold" data-counter="120">120+</div>
+          <p class="mt-1 text-sm text-slate-500">Klien Aktif</p>
+        </div>
+        <div class="rounded-2xl p-6 border border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/40 text-center">
+          <div class="text-4xl font-extrabold" data-counter="340">340+</div>
+          <p class="mt-1 text-sm text-slate-500">Proyek Selesai</p>
+        </div>
+        <div class="rounded-2xl p-6 border border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/40 text-center">
+          <div class="text-4xl font-extrabold" data-counter="98">98%</div>
+          <p class="mt-1 text-sm text-slate-500">Kepuasan Klien</p>
+        </div>
+        <div class="rounded-2xl p-6 border border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/40 text-center">
+          <div class="text-4xl font-extrabold" data-counter="24">24/7</div>
+          <p class="mt-1 text-sm text-slate-500">Dukungan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portofolio" class="py-20">
+    <div class="max-w-7xl mx-auto container-px">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Portofolio Terpilih</h2>
+        <p class="mt-3 text-slate-600 dark:text-slate-300">Beberapa proyek terbaru kami untuk beragam industri.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <!-- Item -->
+        <a href="#" class="group relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800">
+          <img src="https://aluplus.allureindustries.com/files/uploads/2016/03/Pembangunan-Konstruksi-Gedung-1.jpg" alt="Project 1" class="h-60 w-full object-cover transition group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 p-5 text-white">
+            <p class="text-sm opacity-90">Gedung Komersial</p>
+            <h3 class="font-bold text-lg">Pembangunan Kantor 10 Lantai</h3>
+          </div>
+        </a>
+        <!-- Item -->
+        <a href="#" class="group relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800">
+          <img src="https://geotimes.id/wp-content/uploads/2016/12/antarafoto-progres-pembangunan-tol-palindra-211116-lmo-1.jpg" alt="Project 2" class="h-60 w-full object-cover transition group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 p-5 text-white">
+            <p class="text-sm opacity-90">Infrastruktur</p>
+            <h3 class="font-bold text-lg">Pembuatan Jalan Tol</h3>
+          </div>
+        </a>
+        <!-- Item -->
+        <a href="#" class="group relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800">
+          <img src="https://tender-indonesia.com/newsrectory/events/17.proyek-pembangunan-pabrik-kedua-chandra-asri-(tpia)-di-cilegon.jpg" alt="Project 3" class="h-60 w-full object-cover transition group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 p-5 text-white">
+            <p class="text-sm opacity-90">Industri</p>
+            <h3 class="font-bold text-lg">Pabrik Manufaktur Terpadu</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="harga" class="py-20 bg-slate-50 dark:bg-slate-900/30">
+    <div class="max-w-7xl mx-auto container-px">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Paket Harga</h2>
+        <p class="mt-3 text-slate-600 dark:text-slate-300">Transparan, fleksibel, dan sesuai kebutuhan Anda.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <!-- Basic -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white/60 dark:bg-slate-900/40">
+          <h3 class="font-bold text-lg">Starter</h3>
+          <p class="text-sm text-slate-500">Company profile sederhana</p>
+          <div class="mt-4 text-4xl font-extrabold">Rp4,9jt<span class="text-base font-semibold">/project</span></div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li>✔ 5 Halaman</li>
+            <li>✔ Responsive</li>
+            <li>✔ SEO Dasar</li>
+            <li>— Blog</li>
+          </ul>
+          <a href="#kontak" class="mt-6 inline-flex w-full justify-center bg-slate-900 text-white dark:bg-white dark:text-slate-900 px-4 py-2 rounded-xl font-semibold">Mulai</a>
+        </div>
+        <!-- Popular -->
+        <div class="rounded-2xl border-2 border-brand-500 p-6 bg-white dark:bg-slate-900 shadow-glow">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-brand-700 bg-brand-50 dark:bg-brand-600/10 px-3 py-1 rounded-full">Paling Populer</div>
+          <h3 class="mt-2 font-bold text-lg">Growth</h3>
+          <p class="text-sm text-slate-500">Fitur lengkap untuk scaling</p>
+          <div class="mt-4 text-4xl font-extrabold">Rp12,9jt<span class="text-base font-semibold">/project</span></div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li>✔ 12 Halaman + Blog</li>
+            <li>✔ Copywriting</li>
+            <li>✔ Integrasi Form & WA</li>
+            <li>✔ Optimasi Kecepatan</li>
+          </ul>
+          <a href="#kontak" class="mt-6 inline-flex w-full justify-center bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-xl font-semibold">Pilih Paket</a>
+        </div>
+        <!-- Custom -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white/60 dark:bg-slate-900/40">
+          <h3 class="font-bold text-lg">Custom</h3>
+          <p class="text-sm text-slate-500">Kebutuhan khusus enterprise</p>
+          <div class="mt-4 text-4xl font-extrabold">Hubungi Kami</div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li>✔ Fitur sesuai brief</li>
+            <li>✔ Integrasi Sistem</li>
+            <li>✔ SLA & Dukungan</li>
+            <li>✔ Onboarding Tim</li>
+          </ul>
+          <a href="#kontak" class="mt-6 inline-flex w-full justify-center bg-slate-900 text-white dark:bg-white dark:text-slate-900 px-4 py-2 rounded-xl font-semibold">Hubungi Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto container-px">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Apa Kata Klien</h2>
+        <p class="mt-3 text-slate-600 dark:text-slate-300">Cerita nyata dari partner kami.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <figure class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white/60 dark:bg-slate-900/40">
+          <blockquote class="text-slate-700 dark:text-slate-300">“Eksekusi rapi, komunikasi jelas, dan hasil melebihi ekspektasi.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">— Dina, COO Ritel Nasional</figcaption>
+        </figure>
+        <figure class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white/60 dark:bg-slate-900/40">
+          <blockquote class="text-slate-700 dark:text-slate-300">“Traffic naik 3x sejak migrasi website bersama mereka.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">— Arif, Head of Marketing</figcaption>
+        </figure>
+        <figure class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white/60 dark:bg-slate-900/40">
+          <blockquote class="text-slate-700 dark:text-slate-300">“Tim support responsif dan proaktif memberi saran.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">— Rani, Founder HealthTech</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="kontak" class="py-20 bg-slate-50 dark:bg-slate-900/30">
+    <div class="max-w-7xl mx-auto container-px grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-extrabold">Hubungi Kami</h2>
+        <p class="mt-3 text-slate-600 dark:text-slate-300">Ceritakan kebutuhan Anda, kami bantu dari perencanaan hingga eksekusi.</p>
+        <div class="mt-6 space-y-3 text-slate-700 dark:text-slate-300">
+          <p>📞 (0267) 4421200</p>
+          <p>✉️ halo@perusahaan.co</p>
+          <p>🏢 Ruko Green Garden Residence Blok AA Kav 15, Karawang</p>
+        </div>
+      </div>
+      <form class="rounded-2xl p-6 border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm" action="https://formspree.io/f/xbjvzzzz" method="POST">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="text-sm text-slate-500">Nama</label>
+            <input required name="nama" class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent px-4 py-2" />
+          </div>
+          <div>
+            <label class="text-sm text-slate-500">Email</label>
+            <input required type="email" name="email" class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent px-4 py-2" />
+          </div>
+        </div>
+        <div class="mt-4">
+          <label class="text-sm text-slate-500">Subjek</label>
+          <input name="subjek" class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent px-4 py-2" />
+        </div>
+        <div class="mt-4">
+          <label class="text-sm text-slate-500">Pesan</label>
+          <textarea required name="pesan" rows="5" class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent px-4 py-2"></textarea>
+        </div>
+        <button class="mt-6 inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white px-5 py-3 rounded-xl font-semibold">
+          <span>Kirim Pesan</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-10">
+    <div class="max-w-7xl mx-auto container-px grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white">A</span>
+          <span class="font-extrabold text-lg">PT Abqory <span class="text-brand-600">Multi Prima</span></span>
+        </div>
+        <p class="mt-3 text-sm text-slate-500">Mitra teknologi untuk pertumbuhan bisnis Anda.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Perusahaan</h4>
+        <ul class="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <li><a href="#tentang" class="hover:underline">Tentang Kami</a></li>
+          <li><a href="#portofolio" class="hover:underline">Portofolio</a></li>
+          <li><a href="#harga" class="hover:underline">Harga</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold">Layanan</h4>
+        <ul class="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <li>Konstruksi Bangunan Gedung</li>
+          <li>Konstruksi Infrastruktur</li>
+          <li>Konstruksi Industri</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold">Ikuti Kami</h4>
+        <div class="mt-3 flex items-center gap-3 text-slate-600 dark:text-slate-300">
+          <a href="#" aria-label="LinkedIn" class="hover:text-brand-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8h5v16H0zM8 8h4.7v2.2h.1c.7-1.3 2.5-2.6 5.1-2.6 5.5 0 6.5 3.6 6.5 8.2V24h-5V16c0-1.9 0-4.4-2.7-4.4s-3.1 2.1-3.1 4.2V24H8z"/></svg></a>
+          <a href="#" aria-label="Instagram" class="hover:text-brand-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10zm-5 3.5A5.5 5.5 0 1 0 17.5 13 5.5 5.5 0 0 0 12 7.5zm0 2A3.5 3.5 0 1 1 8.5 13 3.5 3.5 0 0 1 12 9.5zM18 6.2a1 1 0 1 0 1 1 1 1 0 0 0-1-1z"/></svg></a>
+          <a href="#" aria-label="YouTube" class="hover:text-brand-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.6 3.5 12 3.5 12 3.5s-7.6 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.8.6 9.4.6 9.4.6s7.6 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.5v-7l6.2 3.5-6.2 3.5z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-8 text-center text-sm text-slate-500">© <span id="year"></span> PT Abqory Multi Prima. Semua Hak Dilindungi.</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // --- Dark mode toggle ---
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const iconSun = document.getElementById('iconSun');
+    const iconMoon = document.getElementById('iconMoon');
+
+    const setTheme = (mode) => {
+      if (mode === 'dark') {
+        root.classList.add('dark');
+        iconSun.classList.remove('hidden');
+        iconMoon.classList.add('hidden');
+      } else {
+        root.classList.remove('dark');
+        iconSun.classList.add('hidden');
+        iconMoon.classList.remove('hidden');
+      }
+      localStorage.setItem('theme', mode);
+    };
+
+    const stored = localStorage.getItem('theme');
+    setTheme(stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+
+    themeToggle.addEventListener('click', () => {
+      const isDark = root.classList.contains('dark');
+      setTheme(isDark ? 'light' : 'dark');
+    });
+
+    // --- Mobile menu ---
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // --- Counters animation ---
+    const counters = document.querySelectorAll('[data-counter]');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const el = entry.target; const target = el.getAttribute('data-counter');
+          const duration = 1200; const start = performance.now();
+          const startVal = 0; const endVal = parseInt(String(target).replace(/\D/g, ''));
+          const suffix = target.replace(/\d/g, '') || '';
+          requestAnimationFrame(function step(ts){
+            const p = Math.min((ts - start)/duration, 1);
+            el.textContent = Math.floor(startVal + (endVal - startVal)*p) + suffix;
+            if (p<1) requestAnimationFrame(step);
+          });
+          obs.unobserve(el);
+        }
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(c=>obs.observe(c));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
