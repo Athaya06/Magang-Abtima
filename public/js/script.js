@@ -16,3 +16,4 @@ setInterval(() => {
 }, 3000);
 
 showTestimonial(currentIndex);
+

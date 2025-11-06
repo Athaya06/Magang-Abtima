@@ -29,10 +29,12 @@
         <a href="#hero" class="hover:text-[#800000] transition">Home</a>
         <a href="#about" class="hover:text-[#800000] transition">Tentang</a>
         <a href="#services" class="hover:text-[#800000] transition">Layanan</a>
-        <a href="#projects" class="hover:text-[#800000] transition">Proyek</a>
-        <a href="#pricing" class="hover:text-[#800000] transition">Pricing</a>
+        <a href="#projects" class="hover:text-[#800000] transition">Portfolio</a>
         <a href="#testimonial" class="hover:text-[#800000] transition">Testimonial</a>
-        <a href="#contact" class="hover:text-[#800000] transition">Kontak</a>
+        <a href="#pricing" class="hover:text-[#800000] transition">Pricing</a>
+        <a href="#partners" class="hover:text-[#800000]">Partner</a>
+        <a href="#karir" class="hover:text-[#800000]">Karir</a>
+        <a href="#maps" class="hover:text-[#800000] transition">Kontak</a>
       </nav>
 
       <!-- CTA -->
@@ -53,9 +55,11 @@
         <a href="#about" class="hover:text-[#800000]">Tentang</a>
         <a href="#services" class="hover:text-[#800000]">Layanan</a>
         <a href="#projects" class="hover:text-[#800000]">Proyek</a>
-        <a href="#pricing" class="hover:text-[#800000]">Pricing</a>
         <a href="#testimonial" class="hover:text-[#800000]">Testimonial</a>
-        <a href="#contact" class="hover:text-[#800000]">Kontak</a>
+        <a href="#pricing" class="hover:text-[#800000]">Pricing</a>
+        <a href="#partners" class="hover:text-[#800000]">Partner</a>
+        <a href="#karir" class="hover:text-[#800000]">Karir</a>
+        <a href="#maps" class="hover:text-[#800000]">Kontak</a>
       </nav>
     </div>
   </header>
